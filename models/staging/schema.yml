@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: stg_general_ledger
+    description: "Cleaned and typed general ledger transactions"
+    columns:
+      - name: transaction_id
+        description: "Unique transaction identifier"
+        tests:
+          - unique
+          - not_null
+      - name: department_id
+        description: "Department that incurred the transaction"
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_departments')
+              field: department_id
+      - name: account_id
+        description: "Account code for the transaction"
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_chart_of_accounts')
+              field: account_id
+      - name: transaction_date
+        tests:
+          - not_null
+      - name: amount
+        tests:
+          - not_null
+
+  - name: stg_departments
+    columns:
+      - name: department_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_budget
+    columns:
+      - name: budget_id
+        tests:
+          - unique
+          - not_null
+      - name: department_id
+        tests:
+          - not_null
+      - name: budgeted_amount
+        tests:
+          - not_null

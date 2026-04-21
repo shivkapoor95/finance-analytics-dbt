@@ -1,0 +1,11 @@
+account_id,account_name,account_type,category
+6001,Salaries,Expense,People
+6002,Bonuses,Expense,People
+6003,Travel & Expenses,Expense,Operations
+6004,Software Subscriptions,Expense,Technology
+6005,Hardware & Equipment,Expense,Technology
+6006,Marketing Campaigns,Expense,Marketing
+6007,Office Supplies,Expense,Operations
+6008,Training & Development,Expense,People
+6009,Consulting Fees,Expense,Operations
+6010,Utilities,Expense,Operations

@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: dim_departments
+    description: "Department reference table containing all Acme Corp departments"
+    columns:
+      - name: department_id
+        description: "Unique department identifier"
+        tests:
+          - unique
+          - not_null
+      - name: department_name
+        description: "Full name of the department"
+      - name: cost_center
+        description: "Cost center code associated with the department"
+
+  - name: dim_accounts
+    description: "Chart of accounts reference table containing all expense account codes"
+    columns:
+      - name: account_id
+        description: "Unique account code identifier"
+        tests:
+          - unique
+          - not_null
+      - name: account_name
+        description: "Full name of the account"
+      - name: account_type
+        description: "Type of account e.g. Expense, Revenue"
+      - name: category
+        description: "Grouping category e.g. People, Technology, Operations"
+
+  - name: fct_budget_vs_actuals
+    description: "Monthly budget vs actual spend by department and account for Acme Corp. Used for variance analysis and financial reporting."
+    columns:
+      - name: department_id
+        description: "Department that incurred the spend"
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_departments')
+              field: department_id
+      - name: account_id
+        description: "Account code for the type of expense"
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_accounts')
+              field: account_id
+      - name: month
+        description: "Month number (1-12)"
+      - name: year
+        description: "Financial year"
+      - name: actual_amount
+        description: "Total actual spend for this department, account and month"
+      - name: budgeted_amount
+        description: "Total budgeted amount for this department, account and month"
+      - name: variance
+        description: "Actual minus budget. Positive = overspent, Negative = underspent"
+      - name: variance_pct
+        description: "Variance as a percentage of budget. Positive = overspent"

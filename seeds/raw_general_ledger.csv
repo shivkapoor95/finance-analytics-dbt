@@ -1,0 +1,29 @@
+transaction_id,department_id,account_id,transaction_date,amount,description
+T001,D001,6001,2024-01-31,51000,January Salaries - Finance
+T002,D001,6002,2024-01-31,4500,January Bonuses - Finance
+T003,D001,6003,2024-01-15,2200,Team Travel - Finance
+T004,D001,6004,2024-01-20,1500,Software Licenses - Finance
+T005,D002,6001,2024-01-31,44000,January Salaries - HR
+T006,D002,6002,2024-01-31,4200,January Bonuses - HR
+T007,D002,6003,2024-01-10,1800,Recruitment Travel - HR
+T008,D002,6008,2024-01-25,3500,Training Program - HR
+T009,D003,6001,2024-01-31,62000,January Salaries - IT
+T010,D003,6004,2024-01-15,9000,Cloud Subscriptions - IT
+T011,D003,6005,2024-01-20,4500,Hardware Purchase - IT
+T012,D003,6009,2024-01-28,5000,IT Consulting - IT
+T013,D004,6001,2024-01-31,40000,January Salaries - Marketing
+T014,D004,6006,2024-01-15,18000,Campaign Spend - Marketing
+T015,D004,6003,2024-01-22,3000,Conference Travel - Marketing
+T016,D005,6001,2024-01-31,55000,January Salaries - Operations
+T017,D005,6007,2024-01-10,1800,Office Supplies - Operations
+T018,D005,6010,2024-01-31,3200,Utilities - Operations
+T019,D001,6001,2024-02-29,51000,February Salaries - Finance
+T020,D001,6002,2024-02-29,5000,February Bonuses - Finance
+T021,D002,6001,2024-02-29,44000,February Salaries - HR
+T022,D002,6008,2024-02-29,2800,Training Program - HR
+T023,D003,6001,2024-02-29,62000,February Salaries - IT
+T024,D003,6004,2024-02-29,8500,Cloud Subscriptions - IT
+T025,D004,6006,2024-02-29,16000,Campaign Spend - Marketing
+T026,D004,6001,2024-02-29,40000,February Salaries - Marketing
+T027,D005,6001,2024-02-29,55000,February Salaries - Operations
+T028,D005,6010,2024-02-29,3100,Utilities - Operations

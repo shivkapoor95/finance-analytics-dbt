@@ -1,0 +1,6 @@
+department_id,department_name,cost_center
+D001,Finance,CC001
+D002,Human Resources,CC002
+D003,Information Technology,CC003
+D004,Marketing,CC004
+D005,Operations,CC005

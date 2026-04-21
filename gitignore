@@ -1,0 +1,7 @@
+target/
+dbt_packages/
+*.duckdb
+*.duckdb.wal
+dbtenv/
+logs/
+.DS_Store

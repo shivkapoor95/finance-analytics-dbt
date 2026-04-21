@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: finance
+    schema: main
+    tables:
+      - name: raw_departments
+      - name: raw_chart_of_accounts
+      - name: raw_budget
+      - name: raw_general_ledger
